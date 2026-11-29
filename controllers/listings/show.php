@@ -7,7 +7,7 @@ $db = new Database($config); //this line of code creates a new Database instance
 //get the unique id from the browser's url by using the $_GET superglobal that is available to the entire workopia application
 $id = $_GET['id'] ?? '';
 
-//the code below adds database protection to prevent unexpected sql injection attacks into the custom database eg. changing sensitive data in the custom database
+//the code below adds database protection to prevent unexpected sql injection attacks into the custom database
 $params = [
     'id' => $id
 ];
