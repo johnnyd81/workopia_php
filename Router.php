@@ -87,7 +87,7 @@ class Router
     }
 
     /*
-     Route the request according to the uri and the specified method 
+     Route the request according to the uri and the unique method 
      @param string $uri
      @param string $method
      @return void
