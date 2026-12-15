@@ -6,7 +6,7 @@ $db = new Database($config); //creates a new Database instance using the custom 
 //the $listings variable contains the fetched available job listings left in the custom workopia database but limits the fetch to 6 listings at a time
 $listings = $db->query('SELECT * FROM listings LIMIT 6')->fetchAll();
 
-//loadView method shown below displays the available job-listings in the custom-designed database
+//loadView method shown below displays the remaining job-listings in the custom-designed database
 loadView('listings/index', [
     'listings' => $listings
 ]);
