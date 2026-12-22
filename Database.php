@@ -23,7 +23,7 @@ class Database
         ];
 
         try {
-            //Create a new PDO instance to interact with the custom-built local workopia database
+            //Create a new PDO instance to interact with the custom-created local workopia database
             $this->conn = new PDO($dsn, $config['username'], $config['password'], $options);
         } catch (PDOException $e) {
             // handles an exception if an error occurs while connecting to the custom-built local database
