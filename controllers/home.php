@@ -9,7 +9,7 @@ $db = new Database($config);
 //fetches all the remaining job-listings found in the custom-designed local workopia database but limits them to 6 job results for each request
 $listings = $db->query('SELECT * FROM listings LIMIT 6')->fetchAll();
 
-//the code below shows the main homepage using the custom-made loadView helper method
+//the code below shows the main homepage using the custom-designed loadView helper method
 loadView('home', [
     'listings' => $listings
 ]);
