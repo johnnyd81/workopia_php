@@ -30,7 +30,7 @@ function loadView($name, $data = [])
         extract($data);
         require $viewPath;
     } else {
-        //print an error message for the user if a specific view isn't available
+        //print a suitable error message for the user if a specific view isn't available
         echo "View {$viewPath} not found!";
     }
 }
